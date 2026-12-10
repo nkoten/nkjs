@@ -20,6 +20,10 @@ class Classe {
     _(this.id);
   }
 
+  static estat() {
+    _("metodo estatico");
+  }
+
   render() {
     _(
       `\n>>> Classe <<<\nnome: ${this.name};\ntipo: ${this.type};\nID: ${this.id}\nmessage: ${this.secret}\n--- --- ---`,
@@ -32,3 +36,5 @@ const classe = new Classe({ name: 'nome', type: 'tipo' });
 classe.get();
 classe.getID();
 classe.render();
+
+Classe.estat();
