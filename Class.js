@@ -1,4 +1,4 @@
-/**
+/** >>> Class.js <<<
  * SISTEMA COMPLETO DE CLASSES EM JAVASCRIPT
  * 
  * Este arquivo unifica todos os conceitos essenciais de Orientação a Objetos no JS:
